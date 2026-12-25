@@ -22,4 +22,4 @@ Keep `<script src="https://the-steel-soul.github.io/kit/more.js" defer></script>
 
 ## Sounds
 
-`a/sons.mp3` holds every sound of the mod in one file; the position of each one is in `SOM` in the page. Made from public domain (CC0) recordings and synthesis. Remove the "next version" note when the version with sounds is on CurseForge.
+`a/sons.mp3` holds every sound of the mod in one file; the position of each one is in `SOM` in the page. Made from public domain (CC0) recordings and synthesis.
